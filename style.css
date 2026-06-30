@@ -1,0 +1,126 @@
+* {
+  width: 100%;
+  box-sizing: border-box; 
+}
+
+body {
+  font-family: "roboto", sans-serif;
+  font-weight: 400;
+}
+
+/*Головна обгортка сайту*/
+.wrapper {
+  max-width: 1920px;
+  box-sizing: border-box;
+  margin: 5px auto; 
+}
+
+/*ПЕРША СЕКЦІЯ*/
+.first-screen {
+  width: inherit;
+  height: 700px;
+  box-sizing: border-box;
+  background-color: #EEEFF1;
+  position: relative;
+  }
+
+  /*Меню*/
+  .first-screen_menu { 
+    position: absolute;
+    display: flex;  /*Дочірні елементи автоматично стають гнучкими блоками*/
+    font-size: 16px;
+    max-width: 565px;
+    max-height: 16px;
+    top: 79px;
+    left: 399px;
+    
+  }
+
+   /*Список меню*/
+     .first-screen_menu ul {
+      display: flex;   /*Дочірні елементи автоматично стають гнучкими блоками*/
+      list-style: none;    
+      align-items: center;
+      justify-content: space-between;
+    }
+
+      .first-screen_menu ul li {
+        padding: 0;
+        margin: 0;
+      }
+
+        .first-screen_menu ul li a {
+          text-align: center;
+          text-decoration: none;
+          width: max-content;
+          letter-spacing: 10%;
+          line-height: 164%;
+          color: black;
+        } 
+
+        #home  {
+          font-weight: 500;
+          color: #34547a; 
+        }
+
+  /*Заголовок*/
+  .first-screen_h1 {
+    position: absolute;
+    display: flex;  /*Дочірні елементи автоматично стають гнучкими блоками*/
+    font-size: 48px;
+    font-weight: 500;
+    max-width: 541px;
+    max-height: 45px;
+    top: 257px;
+    left: 399px;
+  }
+
+  /*Контейнер з текстом після заголовку*/
+  .first-screen_p {
+    position: absolute;
+    display: flex;  /*Дочірні елементи автоматично стають гнучкими блоками*/
+    max-width: 540px;
+    max-height: 67px;
+    top: 362px;
+    left: 400px;
+  }
+
+    /*Сам текст після заголовку (дочірний елемент)*/
+    .first-screen_p p {
+      font-size: 16px;
+      font-weight: 400;
+      color: #727272;
+      text-align: left;
+      line-height: 1.5;  /*Відстань між рядками тексту*/
+    }
+   
+
+  /*Контейнер кнопки*/
+  .first-screen_button {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    max-width: 225px;
+    max-height: 65px;
+    top: 494px;
+    left: 399px;
+    background-color: #34547A;
+  }
+
+    /*Кнопка*/
+    .first-screen_button button {
+      max-width: 143px;
+      max-height: 23px;
+      margin: 25px 41px 17px 41px;
+      padding: 0;
+      font-family: "roboto", sans-serif;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 164%;
+      letter-spacing: 10%;  /*Відстань між буквами*/
+      text-align: center;
+      border: none;
+      background-color: #34547A;
+      color: #FFFFFF;
+    }
+
