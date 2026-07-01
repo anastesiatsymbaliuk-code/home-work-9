@@ -3,6 +3,10 @@
   box-sizing: border-box; 
 }
 
+*::before, *::after {
+  box-sizing: border-box;
+} 
+
 body {
   font-family: "roboto", sans-serif;
   font-weight: 400;
@@ -13,6 +17,7 @@ body {
   max-width: 1920px;
   box-sizing: border-box;
   margin: 5px auto; 
+  background-color: #F9F9F9;
 }
 
 /*ПЕРША СЕКЦІЯ*/
@@ -85,13 +90,13 @@ body {
     left: 400px;
   }
 
-    /*Сам текст після заголовку (дочірний елемент)*/
+    /*Сам текст після заголовку (дочірний елемент)/Перша секція*/
     .first-screen_p p {
       font-size: 16px;
       font-weight: 400;
       color: #727272;
       text-align: left;
-      line-height: 1.5;  /*Відстань між рядками тексту*/
+      line-height: 164%;  /*Відстань між рядками тексту*/
     }
    
 
@@ -124,3 +129,49 @@ body {
       color: #FFFFFF;
     }
 
+
+
+    
+/*ДРУГА СЕКЦІЯ*/
+/*Головний контейнер*/
+.about-me {
+  position: relative;
+  box-sizing: border-box;
+  max-width: 540px;
+  height: 147px;
+  top: 112px;   /*Відступ від першої секції*/
+  left: 690px;  /*Відступ від краю файлу*/
+  align-items: center;
+}
+
+/*Заголовок другої секції*/
+  .about-me_h2 {
+    position: absolute;
+    display: flex;
+    max-width: 403px;
+    max-height: 30px;
+    font-weight: 500;
+    left: 68px;     /*Відступ від головного контейнера друої секції*/
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .about-me_p {
+    position: absolute;
+    display: flex;
+    max-width: 540px;
+    max-height: 67px;
+    top: 50px;
+  }
+    
+  /*Сам текст після заголовку (дочірний елемент)/Друга секція*/
+    .about-me_p p {
+     font-size: 16px;
+     font-weight: 400;
+     color: #727272;
+     text-align: center;
+     line-height: 164%;
+    }
+
+
+ 
