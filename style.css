@@ -137,6 +137,7 @@ body {
 .about-me {
   position: relative;
   box-sizing: border-box;
+  background-color: #F9F9F9;
   max-width: 540px;
   height: 147px;
   top: 112px;   /*Відступ від першої секції*/
@@ -144,34 +145,33 @@ body {
   align-items: center;
 }
 
-/*Заголовок другої секції*/
-  .about-me_h2 {
+ /*Заголовок другої секції*/
+  .about-me h2 {
     position: absolute;
-    display: flex;
     max-width: 403px;
-    max-height: 30px;
+    height: 30px; 
     font-weight: 500;
     left: 68px;     /*Відступ від головного контейнера друої секції*/
     font-size: 32px;
     text-align: center;
   }
 
-  .about-me_p {
+  /*Сам текст після заголовку/Друга секція*/
+  .about-me p {
     position: absolute;
-    display: flex;
     max-width: 540px;
-    max-height: 67px;
-    top: 50px;
+    height: 67px;
+    top: 80px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 164%;
+    color: #727272;
+    text-align: center;
   }
     
-  /*Сам текст після заголовку (дочірний елемент)/Друга секція*/
-    .about-me_p p {
-     font-size: 16px;
-     font-weight: 400;
-     color: #727272;
-     text-align: center;
-     line-height: 164%;
-    }
+  
 
+
+    
 
  
