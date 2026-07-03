@@ -133,7 +133,7 @@ body {
 
     
 /*ДРУГА СЕКЦІЯ*/
-/*Головний контейнер*/
+/*Головний контейнер/Друга секція*/
 .about-me {
   position: relative;
   box-sizing: border-box;
@@ -169,7 +169,60 @@ body {
     text-align: center;
   }
     
+/*ТРЕТЯ СЕКЦІЯ*/
+/*Головний контейнер/Третя секція*/
+.numbers {
+  position: relative;
   
+  background-color: #34547A;
+  width: inherit;
+  height: 250px;
+  top: 212px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 49px;
+}
+
+  /*Контейнер з іконкою*/
+  .numbers_item {
+    max-width: 141px;
+    max-height: 50px;
+    display: flex;
+  }
+
+    /*Сама іконка*/
+    .numbers_item img {
+      width: 50px;
+      height: 50px;
+    }
+
+    /*Контейнер з текстом біля іконки*/
+    .numbers_item_text {
+      box-sizing: border-box;
+      padding-top: 3px;
+      padding-bottom: 3px;
+      padding-left: 20px;
+      color: #FFFFFF;
+    }
+
+    /*Заголовок біля іконки*/
+    .numbers_item h3 {
+      font-weight: 500;
+      font-size: 21px;
+    }
+
+    /*Текст біля іконки*/
+    .numbers_item p {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 164%;
+    }
+
+
+
 
 
     
