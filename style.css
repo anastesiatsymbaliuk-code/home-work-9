@@ -22,23 +22,21 @@ body {
 
 /*ПЕРША СЕКЦІЯ*/
 .first-screen {
+  display: grid;
   width: inherit;
   height: 700px;
   box-sizing: border-box;
   background-color: #EEEFF1;
-  position: relative;
   }
 
   /*Меню*/
   .first-screen_menu { 
-    position: absolute;
-    display: flex;  /*Дочірні елементи автоматично стають гнучкими блоками*/
+    display: inline-flex;  /*Дочірні елементи автоматично стають гнучкими блоками*/
     font-size: 16px;
     max-width: 565px;
-    max-height: 16px;
-    top: 79px;
-    left: 399px;
-    
+    height: 16px;
+    box-sizing: border-box;
+    margin: 79px 956px 0 399px;
   }
 
    /*Список меню*/
@@ -58,7 +56,6 @@ body {
           text-align: center;
           text-decoration: none;
           width: max-content;
-          letter-spacing: 10%;
           line-height: 164%;
           color: black;
         } 
@@ -70,24 +67,18 @@ body {
 
   /*Заголовок*/
   .first-screen_h1 {
-    position: absolute;
-    display: flex;  /*Дочірні елементи автоматично стають гнучкими блоками*/
     font-size: 48px;
     font-weight: 500;
     max-width: 541px;
     max-height: 45px;
-    top: 257px;
-    left: 399px;
+    margin: 162px 980px 0 399px;
   }
 
   /*Контейнер з текстом після заголовку*/
   .first-screen_p {
-    position: absolute;
-    display: flex;  /*Дочірні елементи автоматично стають гнучкими блоками*/
     max-width: 540px;
-    max-height: 67px;
-    top: 362px;
-    left: 400px;
+    height: 67px;
+    margin: 60px 980px 0 400px;
   }
 
     /*Сам текст після заголовку (дочірний елемент)/Перша секція*/
@@ -102,13 +93,10 @@ body {
 
   /*Контейнер кнопки*/
   .first-screen_button {
-    position: absolute;
-    display: flex;
     align-items: center;
-    max-width: 225px;
-    max-height: 65px;
-    top: 494px;
-    left: 399px;
+    width: 225px;
+    height: 65px;
+    margin: 65px 1296px 141px 399px;
     background-color: #34547A;
   }
 
@@ -122,7 +110,6 @@ body {
       font-weight: 400;
       font-size: 16px;
       line-height: 164%;
-      letter-spacing: 10%;  /*Відстань між буквами*/
       text-align: center;
       border: none;
       background-color: #34547A;
@@ -135,33 +122,28 @@ body {
 /*ДРУГА СЕКЦІЯ*/
 /*Головний контейнер/Друга секція*/
 .about-me {
-  position: relative;
   box-sizing: border-box;
   background-color: #F9F9F9;
   max-width: 540px;
   height: 147px;
-  top: 112px;   /*Відступ від першої секції*/
-  left: 690px;  /*Відступ від краю файлу*/
+  margin: 112px 690px 50px 690px;
   align-items: center;
 }
 
  /*Заголовок другої секції*/
   .about-me h2 {
-    position: absolute;
     max-width: 403px;
     height: 30px; 
     font-weight: 500;
-    left: 68px;     /*Відступ від головного контейнера друої секції*/
     font-size: 32px;
+    margin: 50px 69px 50px 68px;
     text-align: center;
   }
 
   /*Сам текст після заголовку/Друга секція*/
   .about-me p {
-    position: absolute;
     max-width: 540px;
     height: 67px;
-    top: 80px;
     font-size: 16px;
     font-weight: 400;
     line-height: 164%;
@@ -172,59 +154,143 @@ body {
 /*ТРЕТЯ СЕКЦІЯ*/
 /*Головний контейнер/Третя секція*/
 .numbers {
-  position: relative;
-  
   background-color: #34547A;
-  width: inherit;
-  height: 250px;
-  top: 212px;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 49px;
+  max-width: 1920px;
+  height: 250px; 
 }
 
-  /*Контейнер з іконкою*/
-  .numbers_item {
-    max-width: 141px;
-    max-height: 50px;
+    .numbers div {
     display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 49px;
   }
 
-    /*Сама іконка*/
-    .numbers_item img {
-      width: 50px;
-      height: 50px;
+    /*Контейнер з іконкою*/
+    .numbers_item {
+      display: flex;
+      max-width: 141px;
+      max-height: 50px;
     }
 
-    /*Контейнер з текстом біля іконки*/
-    .numbers_item_text {
-      box-sizing: border-box;
-      padding-top: 3px;
-      padding-bottom: 3px;
-      padding-left: 20px;
-      color: #FFFFFF;
-    }
+      /*Сама іконка*/
+      .numbers_item img {
+        width: 50px;
+        height: 50px;
+      }
 
-    /*Заголовок біля іконки*/
-    .numbers_item h3 {
+      /*Контейнер з текстом біля іконки*/
+      .numbers_item_text {
+        box-sizing: border-box;
+        padding-top: 3px;
+        padding-bottom: 3px;
+        padding-left: 20px;
+        color: #FFFFFF;
+      }
+
+      /*Заголовок біля іконки*/
+      .numbers_item h3 {
+        font-weight: 500;
+        font-size: 21px;
+      }
+
+      /*Текст біля іконки*/
+      .numbers_item p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 164%;
+      }
+
+
+/*ЧЕТВЕРТА СЕКЦІЯ*/
+/*Головний контейнер/Четверта секція*/
+.video {
+  display: grid;
+  box-sizing: border-box;
+  width: inherit;
+  height: 1004px;
+  background-color: #F9F9F9;
+}
+
+  /*Міні-Контейнер четвертої секції*/
+  .video_text {
+    display: grid;
+    max-width: 540px;
+    height: 147px;
+    margin: 100px 690px 57px 690px;
+  }
+
+    /*Заголовок четвертої секції*/
+    .video_text h2 {
+      max-width: 403px;
+      height: 30px;
       font-weight: 500;
-      font-size: 21px;
+      font-size: 32px;
+      margin: 0 69px 50px 68px;
+      text-align: center;
     }
 
-    /*Текст біля іконки*/
-    .numbers_item p {
-      font-weight: 400;
+    /*Сам текст після заголовку/Четверта секція*/
+    .video_text p {
+      max-width: 540px;
+      height: 67px;
       font-size: 16px;
+      font-weight: 400;
       line-height: 164%;
+      color: #727272;
+      text-align: center;
+      
     }
 
+  .video_images {
+    position: relative;
+  }
 
+    .video_images_1 {
+      width: 1100px;
+      height: 600px;
+      margin: 0 405px 100px 405px;
+    }
 
+    .fa-circle-play {
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      top: 250px;
+      left: 910px;
+      font-size: 100px;
+      z-index: 10;
+      color: #FFFFFF;
+}
 
+footer {
+  display: grid;
+  background-color: #34547A;
+  max-width: 1920px;
+  height: 151px; 
+}
 
-    
+  footer h3 {
+    max-width: 219px;
+    height: 19px;
+    font-weight: 500;
+    font-size: 21px;
+    color: #FFFFFF;
+    margin: 50px 1295px 10px 406px;
+  }
+
+  footer p {
+    max-width: 193px;
+    height: 12px;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 164%;
+    color: #FFFFFF;
+    margin: 10px 1321px 50px 406px;
+  }
 
  
